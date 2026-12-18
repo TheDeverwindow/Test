@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playing With Fire 2 - Édition Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="arcade-cabinet">
+    <div class="top-bar">
+      <div class="title-block">
+        <h1>PLAYING WITH FIRE 2</h1>
+      </div>
+      <div class="controls-bar">
+        <select id="modeSelect">
+          <option value="1">1 Joueur vs 3 Bots</option>
+          <option value="2">2 Joueurs vs 2 Bots</option>
+        </select>
+        <div class="timer-box">⏱️ <span id="timer">03:00</span></div>
+        <button id="restartBtn">Nouvelle Partie</button>
+      </div>
+    </div>
+
+    <div class="players-hud" id="playersHud">
+      <!-- Généré dynamiquement par JS -->
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas" width="600" height="520"></canvas>
+      <div id="overlayMessage" class="overlay hidden">
+        <h2 id="overlayTitle">VICTOIRE !</h2>
+        <p id="overlaySub">Tous les adversaires sont éliminés.</p>
+        <button id="overlayBtn">Rejouer</button>
+      </div>
+    </div>
+
+    <div class="legend">
+      <div><strong>J1 (Bleu) :</strong> Flèches + Espace (Dynamite) + Entrée (Détonateur)</div>
+      <div><strong>J2 (Rouge) :</strong> ZQSD + A/Shift (Dynamite) + E (Détonateur)</div>
+      <div class="bonus-list">
+        <span>🔥 Portée</span> | <span>🧨 Dynamite +1</span> | <span>⚡ Vitesse</span> | <span>👟 Pousser</span> | <span>🕹️ Détonateur</span> | <span>❤️ +1 Vie</span>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
